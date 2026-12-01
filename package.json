@@ -1,0 +1,15 @@
+{
+  "name": "cj-ui-kit",
+  "version": "1.0.0",
+  "description": "A reusable FSCSS UI component library.",
+  "keywords": [
+    "fscss",
+    "ui-kit",
+    "components",
+    "css",
+    "buttons",
+    "cards"
+  ],
+  "license": "MIT",
+  "author": "Joshua Onofe (CJ-Tech17)"
+}
