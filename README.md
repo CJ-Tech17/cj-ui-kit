@@ -4,7 +4,7 @@
 
 A reusable FSCSS component library for building consistent user interfaces with less repetitive styling.
 
-Components
+## Components
 
 - Design Tokens: reusable colours, backgrounds, text, borders, radii and shadows.
 - Buttons: primary, secondary, outline, ghost, danger, small and large.
@@ -14,7 +14,7 @@ Components
 - Form Inputs: reusable input fields.
 - Avatars: customizable avatar sizes.
 
-Usage
+## Usage
 
 Import the components you need:
 
@@ -32,13 +32,15 @@ Import the components you need:
 ) from cj-ui-kit)
 
 @cj-root()
+```
 
 The registry import will work once CJ UI Kit is published and registered.
 
-Local Usage
+## Local Usage 
 
 You can also import directly from the source file:
 
+```fscss
 @import((
   cj-root,
   cj-button,
@@ -49,7 +51,7 @@ You can also import directly from the source file:
 @cj-root()
 ```
 
-Compilation
+## Compilation
 
 Compile the library:
 
@@ -63,9 +65,10 @@ Compile the example:
 cd example
 fscss example.fscss style.css
 ```
+
 Open "example/index.html" in a browser to view the component showcase.
 
-Project Structure
+## Project Structure
 
 ```text
 cj-ui-kit/
@@ -83,6 +86,6 @@ cj-ui-kit/
 └── README.md
 ```
 
-Author
+## Author
 
 CJ-Tech17
