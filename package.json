@@ -11,5 +11,27 @@
     "cards"
   ],
   "license": "MIT",
-  "author": "Joshua Onofe (CJ-Tech17)"
+  "author": "Joshua Onofe (CJ-Tech17)",
+  "extension": "fscss",
+  "fscss_version": ">=1.2.6",
+  "engines": {
+    "fscss": ">=1.2.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CJ-Tech17/cj-ui-kit"
+  },
+  "bugs": {
+    "url": "https://github.com/CJ-Tech17/cj-ui-kit/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "",
+      "helpers": []
+    },
+    "modules": [
+      "./module/cj-ui-kit.fscss"
+    ],
+    "remote": "./module/cj-ui-kit.fscss"
+  }
 }
