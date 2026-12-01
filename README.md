@@ -18,6 +18,7 @@ Usage
 
 Import the components you need:
 
+```fscss
 @import((
   cj-root,
   cj-button,
@@ -46,22 +47,27 @@ You can also import directly from the source file:
 ) from "../module/cj-ui-kit.fscss")
 
 @cj-root()
+```
 
 Compilation
 
 Compile the library:
 
+```bash
 fscss module/cj-ui-kit.fscss module/cj-ui-kit.css
+```
 
 Compile the example:
 
+```bash
 cd example
 fscss example.fscss style.css
-
+```
 Open "example/index.html" in a browser to view the component showcase.
 
 Project Structure
 
+```text
 cj-ui-kit/
 ├── module/
 │   ├── cj-ui-kit.fscss
@@ -75,6 +81,7 @@ cj-ui-kit/
 │   └── cj-profile.png
 ├── package.json
 └── README.md
+```
 
 Author
 
