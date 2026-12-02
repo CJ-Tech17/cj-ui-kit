@@ -34,7 +34,7 @@ Import the components you need:
 @cj-root()
 ```
 
-The registry import will work once CJ UI Kit is published and registered.
+CJ UI Kit is available through the FSCSS Libraries directory.
 
 ## Local Usage 
 
@@ -72,6 +72,8 @@ Open "example/index.html" in a browser to view the component showcase.
 
 ```text
 cj-ui-kit/
+├── assets/
+│   └── cj-ui-kit-logo.png
 ├── module/
 │   ├── cj-ui-kit.fscss
 │   └── cj-ui-kit.css
@@ -82,10 +84,13 @@ cj-ui-kit/
 │   ├── docs.css
 │   ├── docs.js
 │   └── cj-profile.png
+├── LICENSE
 ├── package.json
 └── README.md
 ```
 
 ## Author
 
-CJ-Tech17
+Joshua Onofe
+Creator and Maintainer of CJ UI Kit.
+Founder of CJ-Tech17.
