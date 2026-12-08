@@ -5,25 +5,40 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#0b1110">
   <title>CJ UI Kit | Developer Documentation</title>
+  <link rel="icon" type="image/png" href="../assets/cj-ui-kit-logo-transparent.png">
   <link rel="stylesheet" href="../module/cj-ui-kit.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="docs.css">
+  <link rel="stylesheet" href="showcase.css?v=20261208-2">
 </head>
 <body>
 
 <div class="app-shell">
 
-  <aside class="sidebar">
+  <aside class="sidebar" id="cj-documentation-sidebar">
     <div class="brand">
-      <div class="brand-mark">CJ</div>
+      <img class="brand-logo" src="../assets/cj-ui-kit-logo-transparent.png" alt="CJ UI Kit logo">
       <div>
         <strong>CJ UI Kit</strong>
         <span>FSCSS COMPONENTS</span>
       </div>
-    </div>
+
+
+        <button
+          class="mobile-nav-toggle"
+          id="cj-mobile-menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-controls="cj-mobile-navigation"
+          aria-expanded="false"
+          title="Open navigation"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
 
     <div class="sidebar-label">DOCUMENTATION</div>
-    <nav>
+    <nav id="cj-mobile-navigation">
       <a class="nav-link active" href="#overview">Overview</a>
       <a class="nav-link" href="#buttons">Buttons</a>
       <a class="nav-link" href="#cards">Cards</a>
@@ -42,8 +57,22 @@
   </aside>
 
   <main class="main-content">
+    <button
+      class="sidebar-toggle"
+      id="cj-sidebar-toggle"
+      type="button"
+      aria-label="Close documentation sidebar"
+      aria-controls="cj-documentation-sidebar"
+      aria-expanded="true"
+      title="Close sidebar"
+    >
+      <span aria-hidden="true">☰</span>
+    </button>
 
     <section class="hero" id="overview">
+      <div class="hero-brand">
+        <img src="../assets/cj-ui-kit-logo-transparent.png" alt="CJ UI Kit logo">
+      </div>
       <div class="eyebrow">INTRODUCING CJ UI KIT</div>
       <h1>Build better interfaces.<br><span>One component at a time.</span></h1>
       <p>A reusable FSCSS component library for creating consistent, modern web interfaces with less repetitive code.</p>
@@ -314,6 +343,6 @@
   </main>
 </div>
 
-  <script src="docs.js"></script>
+  <script src="docs.js?v=20261208-2"></script>
 </body>
 </html>
