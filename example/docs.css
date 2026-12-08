@@ -299,9 +299,21 @@ body {
   font-family: inherit;
 }
 
-.showcase-card button:hover {
+.showcase-card button:hover:not(:disabled) {
   filter: brightness(1.12);
   transform: translateY(-1px);
+}
+
+.showcase-card button:focus-visible {
+  outline: 2px solid #50d99a;
+  outline-offset: 4px;
+}
+
+.showcase-card button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  filter: none;
+  transform: none;
 }
 
 .demo-primary,
@@ -352,6 +364,24 @@ code {
   color: #dce9e1;
   background: #121c18;
   border-color: #26372e;
+}
+
+.demo-interactive {
+  display: block;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.demo-interactive:hover {
+  transform: translateY(-3px);
+  border-color: #50d99a;
+  box-shadow: 0 8px 24px rgba(80, 217, 154, 0.12);
+}
+
+.demo-interactive:focus-visible {
+  outline: 2px solid #50d99a;
+  outline-offset: 4px;
 }
 
 .demo-card h3,
